@@ -64,11 +64,10 @@ The project is written in pure Java and needs Java Runtime 8+. It is available o
 * Postgres
 * Oracle
 * MySql
+* Miscrosoft Sql
 * H2
 * Yandex ClickHouse
 * [Adding a custom database support is easy](https://github.com/vkorobkov/jfixtures#how-to-add-a-custom-database-support-eg-h2) or [submit us an issue](https://github.com/vkorobkov/jfixtures/issues)
-
-There is a ticket for adding [MS SQL](https://github.com/vkorobkov/jfixtures/issues/49) dialect support
 
 ### Dependencies
 By the moment JFixtures has only one compile time dependency - `org.yaml:snakeyaml:jar` for parsing source YML files.
