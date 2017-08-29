@@ -60,15 +60,12 @@ good_comment: # This is the alias for the row below
 * JFixtures has circular dependencies detection between tables
 
 ## Tech details
-The project is written in pure Java and needs Java Runtime 8+. It is available on maven central [![Maven Central](https://maven-badges.herokuapp.com/maven-central/cz.jirutka.rsql/rsql-parser/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.github.vkorobkov/jfixtures) as a library or there is [a command line interface for it](https://github.com/vkorobkov/jfixtures-cmd). Supported databases are:
-* Postgres
-* Oracle
+The project is written in pure Java and needs Java Runtime 8+. It is available on maven central [![Maven Central](https://maven-badges.herokuapp.com/maven-central/cz.jirutka.rsql/rsql-parser/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.github.vkorobkov/jfixtures) as a library or there is [a command line interface for it](https://github.com/vkorobkov/jfixtures-cmd)
+
+JFixtures support a few database dialects:
+* `SQL 99` which covers many databases(Postgres, Oracle, H2, SqlLite, Yandex ClickHouse, Sybase and many others)
 * MySql
-* Miscrosoft Sql
-* Yandex ClickHouse
-* Sybase
-* H2
-* SqlLite
+* Miscrosoft Sql 
 * [Adding a custom database support is easy](https://github.com/vkorobkov/jfixtures#how-to-add-a-custom-database-support-eg-h2) or [submit us an issue](https://github.com/vkorobkov/jfixtures/issues)
 
 ### Dependencies
