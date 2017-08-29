@@ -74,4 +74,4 @@ By the moment JFixtures has only one compile time dependency - `org.yaml:snakeya
 ## Feedback and contribution
 We are always happy to get any kind of feedback in any form: github issues, pull requests, or just contact us by email directly(you'll find them in [pom.xml](https://github.com/vkorobkov/jfixtures/blob/master/pom.xml)
 
-Also, welcome to [join us on slack](jfixtures.slack.com)
+Also, welcome to [join us on slack](https://jfixtures.slack.com)
