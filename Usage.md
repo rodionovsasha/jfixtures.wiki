@@ -35,4 +35,4 @@ JFixtures.msSql("/home/user/fixtures-folder").toFile("home/user/test-data.sql");
 ```
 
 ## JFixtures as a command line tool
-JFixtures is also distributed as a self packaged runnable jar which could be used as command line utility. This is a separate project, please, [check out it on GitHub](https://github.com/vkorobkov/jfixtures-cmd)
+JFixtures is also distributed as a self packaged runnable jar which could be used as command line utility. This is a separate project, please, [check it out on GitHub](https://github.com/vkorobkov/jfixtures-cmd)
