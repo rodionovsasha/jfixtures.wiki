@@ -40,6 +40,8 @@ good_comment: # This is the alias for the row below
 
 * Since every row of every table has an alias, JFixtures takes care of automatic primary keys generation so no need to deal with these numbers at in 99% of cases. For the remaining 1% there is an ability to define primary keys values manually.
 
+* JFixtures resolves references to foreign tables by aliases instead of foreign key numeric values
+
 * JFixtures takes care of the tables order, finding the dependencies between tables and aligning the dependent tables first. For example, if table `comments` has foreign keys to tables `users` and `tickets`, then `users`/`tickets` go first in the result SQL to satisfy `comments`.
 
 * JFixtures provides a nice file system structure to break data into files:
