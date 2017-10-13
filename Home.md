@@ -3,6 +3,7 @@
 
 ## Preface 
 JFixtures creation is inspired by [Ruby On Rails fixtures](http://api.rubyonrails.org/v3.2/classes/ActiveRecord/Fixtures.html) - it helps to define test data in a human readable YML format and then to transform the data to the SQL language which your database understands. So it is a sort of YML to SQL converter.
+As for java world, JFixtures could be compared with DBUnit library.
 
 ## JFixtures VS plain SQL
 * With plain SQL it is hard to match values to column names even when you format SQL well:
