@@ -14,7 +14,7 @@ But the only exception does exist: dots in fixture file name are prohibited, exc
 + search/
     articles.yaml   # search.articles
     references.yaml # search.references
-  + old
+  + old/
       usage.yaml    # search.old.usage
       failures.yaml # search.old.failures
 ```
