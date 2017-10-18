@@ -24,10 +24,10 @@ user_1:
   is_admin: true
   is_guest: false
 ```
-or
-```
-vlad: { first_name: 'Vladimir', last_name: 'Korobkov', sex: 'm', age: 29, is_admin: true, is_guest: false }
-homer: { first_name: 'Homer', last_name: 'Griffin', sex: 'm', age: 45, is_admin: false, is_guest: true }
+or the compact forst:
+```yml
+vlad: { first_name: 'Vladimir', last_name: 'Korobkov', sex: 'm', age: 29 }
+homer: { first_name: 'Homer', last_name: 'Griffin', sex: 'm', age: 45 }
 ```
 * References to other tables _are numbers_ in plain SQL:
 ```sql
