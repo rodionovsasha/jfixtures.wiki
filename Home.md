@@ -24,7 +24,7 @@ user_1:
   is_admin: true
   is_guest: false
 ```
-or the compact forst:
+or the compact form:
 ```yml
 vlad: { first_name: 'Vladimir', last_name: 'Korobkov', sex: 'm', age: 29 }
 homer: { first_name: 'Homer', last_name: 'Griffin', sex: 'm', age: 45 }
