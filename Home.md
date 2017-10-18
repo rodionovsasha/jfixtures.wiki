@@ -24,6 +24,11 @@ user_1:
   is_admin: true
   is_guest: false
 ```
+or
+```
+vlad: { first_name: 'Vladimir', last_name: 'Korobkov', sex: 'm', age: 29, is_admin: true, is_guest: false }
+homer: { first_name: 'Homer', last_name: 'Griffin', sex: 'm', age: 45, is_admin: false, is_guest: true }
+```
 * References to other tables _are numbers_ in plain SQL:
 ```sql
 INSERT INTO comment(id, ticket_id, user_id, text) VALUES (1, 4, 8, 'Hello, world');
