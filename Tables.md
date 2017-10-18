@@ -27,4 +27,4 @@ Note, that YAML files [have two valid extensions](https://en.wikipedia.org/wiki/
     comments.yaml   # public.comments
     comments.yml    # public.comments
 ```
-JFixtures will throw an exception because `public.comments` table was defined twice in this example(by `public/comments.yaml` and `public/comments.yml`).
+JFixtures will throw an exception because `public.comments` table was defined twice in this example(by `public/comments.yaml` and `public/comments.yml`)
