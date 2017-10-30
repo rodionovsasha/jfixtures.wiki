@@ -1,0 +1,48 @@
+## Overview
+
+As it was already mentioned, fixtures are files with `.yml`(or `.yaml`) extension located at the source folder. JFixtures scans fixtures recursively and converts them into a _single_ destination SQL file.
+
+The order fixtures appear in destination SQL is _not_ determined except the only rule: dependencies automatically go first. For instance, if table `ticket` refers(has a foreign key) to table `user` means `user` is a _dependency_ of `ticket` and `user` strictly goes _before_ `ticket`.
+
+This chapter explains how exactly a single fixture gets converted into a piece of SQL. 
+
+## Baking a fixture
+
+Let's do a few steps in order to show how JFixtures turns YML into SQL:
+
+1. Create a fixture file named `users.yml` in a folder called `fixtures`
+
+2. Put some content into `users.yml`:
+```yaml
+homer:
+  name: Homer J
+  age: 35
+  hobby: beer
+  children: 3
+
+flanders:
+  name: Nat Flanders
+  age: 40
+  hobby: bible
+  children: 2
+```
+
+3. Call JFixtures:
+```java
+import com.github.vkorobkov.jfixtures.JFixtures
+
+JFixtures.sql99("fixtures").toFile("test-data.sql")
+```
+
+4. Print the output SQL file:
+```bash
+cat test-data.sql
+```
+
+The last step shows the actual generated SQL content like this:
+```sql
+DELETE FROM "users";
+INSERT INTO "users" ("id", "name", "age", "hobby", "children") VALUES (99560979, 'Homer J', 35, 'beer', 3);
+INSERT INTO "users" ("id", "name", "age", "hobby", "children") VALUES (1620939541, 'Nat Flanders', 40, 'bible', 2);
+```
+This is exactly what our fixture has turned into.
