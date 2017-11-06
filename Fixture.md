@@ -34,15 +34,13 @@ import com.github.vkorobkov.jfixtures.JFixtures
 JFixtures.sql99("fixtures").toFile("test-data.sql")
 ```
 
-4. Print the output SQL file:
+4. Print the result:
 ```bash
 cat test-data.sql
 ```
 
-The last step shows the actual generated SQL content like this:
 ```sql
 DELETE FROM "users";
 INSERT INTO "users" ("id", "name", "age", "hobby", "children") VALUES (99560979, 'Homer J', 35, 'beer', 3);
 INSERT INTO "users" ("id", "name", "age", "hobby", "children") VALUES (1620939541, 'Nat Flanders', 40, 'bible', 2);
 ```
-This is exactly what our fixture has turned into.
