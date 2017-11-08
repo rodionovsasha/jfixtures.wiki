@@ -44,3 +44,10 @@ DELETE FROM "users";
 INSERT INTO "users" ("id", "name", "age", "hobby", "children") VALUES (99560979, 'Homer J', 35, 'beer', 3);
 INSERT INTO "users" ("id", "name", "age", "hobby", "children") VALUES (1620939541, 'Nat Flanders', 40, 'bible', 2);
 ```
+
+## Understanding the result
+As it shown above, our fixture compiled into 3 lines on SQL code. The first line cleans the table up, so old data can be replaced without any conflicts:
+```sql
+DELETE FROM "users";
+```
+See more about [table cleanup](https://github.com/vkorobkov/jfixtures/wiki/Table-cleanup) configuration: it could use `DELETE`, `TRUNCATE` or any user defined SQL commands.
