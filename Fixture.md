@@ -46,7 +46,8 @@ INSERT INTO "users" ("id", "name", "age", "hobby", "children") VALUES (162093954
 ```
 
 ## Understanding the result
-As it shown above, our fixture compiled into 3 lines on SQL code. The first line cleans the table up, so old data can be replaced without any conflicts:
+### Cleanup
+The first line cleans the table up, so old data can be replaced without any conflicts:
 ```sql
 DELETE FROM "users";
 ```
