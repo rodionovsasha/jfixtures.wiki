@@ -26,7 +26,7 @@ flanders:
   hobby: bible
   children: 2
 ```
-* There is also a compact form when a row does not have many columns:
+PS: The same YAML could be written with compact syntax:
 ```yaml
 homer: { name: 'Homer J', age: 35, hobby: 'beer', children: 3 }
 flanders: { name: 'Nat Flanders', age: 40, hobby: 'bible', children: 2 }
