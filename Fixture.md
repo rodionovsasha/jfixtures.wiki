@@ -54,4 +54,6 @@ DELETE FROM "users";
 See more about [table cleanup](https://github.com/vkorobkov/jfixtures/wiki/Table-cleanup) configuration: it could use `DELETE`, `TRUNCATE` or any user defined SQL commands.
 
 ### Data translation
-Last two lines whow that all the data fields(`name`, `age`, `hobby`, `children`) from the source yaml got mapped as they are to correspondingly named columns in SQL. There is no any implicit conventions or conversions for column names.
+Last two lines show that all the data fields(`name`, `age`, `hobby`, `children`) from the source yaml got mapped as they are to correspondingly named columns in SQL. There is no any implicit conventions or conversions for column names.
+
+Note, that table(`"users"`) and column names(`"name"`, `"age"`, `"hobby"`, `"children"`) are properly escaped depending on the SQL dialect. Such escaping prevents conflicts between user defined names and SQL reserved keywords.
