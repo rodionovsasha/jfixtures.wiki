@@ -62,3 +62,6 @@ See more about [table cleanup](https://github.com/vkorobkov/jfixtures/wiki/Table
 Last two lines show that all the data fields(`name`, `age`, `hobby`, `children`) from the source yaml got mapped as they are to correspondingly named columns in SQL. There is no any implicit conventions or conversions for column names.
 
 Note, that table(`"users"`) and column names(`"name"`, `"age"`, `"hobby"`, `"children"`) are properly escaped depending on the SQL dialect. Such escaping prevents conflicts between user defined names and SQL reserved keywords.
+
+### Primary keys generation
+Primary keys(`id` column) were generating automatically basing on the row name in fixtures: `99560979` for `homer` and `1620939541` for `flanders`.
