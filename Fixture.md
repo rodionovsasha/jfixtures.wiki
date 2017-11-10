@@ -64,4 +64,9 @@ Last two lines show that all the data fields(`name`, `age`, `hobby`, `children`)
 Note, that table(`"users"`) and column names(`"name"`, `"age"`, `"hobby"`, `"children"`) are properly escaped depending on the SQL dialect. Such escaping prevents conflicts between user defined names and SQL reserved keywords.
 
 ### Primary keys generation
-Primary keys(`id` column) were generating automatically basing on the row name in fixtures: `99560979` for `homer` and `1620939541` for `flanders`.
+Primary keys(`id` columns) and their values were generated automatically, basing on the row aliases in fixtures: 
+```yaml
+homer: { name: 'Homer J', age: 35, hobby: 'beer', children: 3 } # id = 99560979 for homer
+flanders: { name: 'Nat Flanders', age: 40, hobby: 'bible', children: 2 } # id = 1620939541 for flanders
+````
+PK generation process it configurable: user can define PK manually for a row, PK column name could be changed to any other(by default it is `id`) and also auto PK generation could be switched off. Different properties could be applies to different tables. Read more on [Primary keys generation](https://github.com/vkorobkov/jfixtures/wiki/Primary-keys-generation) article.
