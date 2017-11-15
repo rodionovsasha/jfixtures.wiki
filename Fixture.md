@@ -63,7 +63,7 @@ Last two lines show that row's column nodes(`name`, `age`, `hobby`, `children`) 
 
 Note, that table(`"users"`) and column names(`"name"`, `"age"`, `"hobby"`, `"children"`) are properly escaped depending on the SQL dialect. Such escaping prevents conflicts between user defined names and SQL reserved keywords.
 
-### Primary keys generation
+### Primary keys
 Primary keys(`id` columns) and their values were generated automatically, basing on the row aliases in fixtures: 
 ```yaml
 homer: { name: 'Homer J', age: 35, hobby: 'beer', children: 3 } # id = 99560979 for homer
