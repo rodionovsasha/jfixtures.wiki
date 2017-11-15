@@ -69,4 +69,4 @@ Primary keys(`id` columns) and their values were generated automatically, basing
 homer: { name: 'Homer J', age: 35, hobby: 'beer', children: 3 } # id = 99560979 for homer
 flanders: { name: 'Nat Flanders', age: 40, hobby: 'bible', children: 2 } # id = 1620939541 for flanders
 ````
-PK generation process it configurable: user can specify primary keys manually in favor of auto generation, PK column name could be changed to any other(by default it is `id`) and also auto generation could be switched off entirely. Different properties could be applies to different tables. Read more on [primary keys generation](https://github.com/vkorobkov/jfixtures/wiki/Primary-keys-generation) article.
+PK generation process it configurable: user can specify primary keys manually in favor of auto generation, PK column name could be changed to any other(by default it is `id`) and also auto generation could be switched off entirely. Different properties can be applied to different tables. Read more on [primary keys generation](https://github.com/vkorobkov/jfixtures/wiki/Primary-keys-generation) article.
