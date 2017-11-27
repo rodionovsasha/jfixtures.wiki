@@ -3,10 +3,12 @@ Yaml and SQL(and different SQL dialects, of course) have slightly different syst
 ## Strings
 [Strings](http://yaml.org/type/str.html) will be implicitly converted to SQL string literals and formatted depending on the selected SQL dialect. For SQL99, for instance, the string value will be surrounded with single quotes: `Hello` in YAML turns into `'Hello'` in SQL.
 
-## Plain SQL values
-As it was described above, string values will be converted to SQL string literals(`"Homer"` turns to `'Homer'`), but what if we need to write a SQL expression itself as a value? There is `sql:` prefix for these purposes: `sql:DEFAULT` turns to `DEFAULT`, `sql:NOW()` turns to `NOW()` and so on.
+There is also an explicit way to declare a string literal: `text:` prefix: `text:hello` turns into `'hello'`, `text:text` turns into `'text'`.
 
-What if you want a string SQL literal with `'sql'` value? Another trick - write `text:sql` in yaml. Combining `sql:` and `text:` prefixes it is possible to write any string literal or plain SQL expression in the destination SQL.
+## Plain SQL values
+As it was described above, string values will be converted to SQL string literals(`Homer` turns to `'Homer'`), but what if we need to write a SQL expression itself as a value? There is `sql:` prefix for these purposes: `sql:DEFAULT` turns to `DEFAULT`, `sql:NOW()` turns to `NOW()` and so on.
+
+Using `sql:` and `text:` prefixes it is possible to express any string literal or any plain SQL expression.
 
 ## Not supported types
 Following YAML types are not supported by JFixtures at the moment and an exception will be thrown if they occur:
