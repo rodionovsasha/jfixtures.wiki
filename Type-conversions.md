@@ -10,6 +10,15 @@ As it was described above, string values will be converted to SQL string literal
 
 Having `sql:` and `text:` prefixes it is possible to express any string literal and any plain SQL expression.
 
+## NULL
+[YAML nulls](http://yaml.org/type/null.html) (`~`, `null`, `Null`, `NULL` or just empty value) will be converted into `NULL`
+
+## Booleans
+[YAML booleans](http://yaml.org/type/bool.html) will be converted to either `TRUE` or `FALSE` SQL boolean literals.
+
+## Integer and floats
+[Integers](http://yaml.org/type/int.html) and [floats](http://yaml.org/type/float.html) will be converted to SQL as they are like `5`, `200` and `3.14` numeric literals
+
 ## Not supported types
 Following YAML types are not supported by JFixtures at the moment and an exception will be thrown if they occur:
 * [binaries](http://yaml.org/type/binary.html)
