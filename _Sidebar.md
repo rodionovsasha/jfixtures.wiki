@@ -4,3 +4,4 @@
 - [Terminology](https://github.com/vkorobkov/jfixtures/wiki/Terminology)
 - [Tables](https://github.com/vkorobkov/jfixtures/wiki/Tables)
 - [Fixture](https://github.com/vkorobkov/jfixtures/wiki/Fixture)
+- [Type conversions](https://github.com/vkorobkov/jfixtures/wiki/Type-conversions)
