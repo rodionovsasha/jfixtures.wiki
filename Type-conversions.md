@@ -3,7 +3,7 @@ Yaml and SQL(and different SQL dialects, of course) have slightly different syst
 ## Strings
 [Strings](http://yaml.org/type/str.html) will be implicitly converted to SQL string literals and formatted depending on the selected SQL dialect. For SQL99, for instance, the string value will be surrounded with single quotes: `Hello` in YAML turns into `'Hello'` in SQL.
 
-There is also an explicit way to declare a string literal - it is a `text:` prefix. So `text:hello` turns into `'hello'`, `text:text` turns into `'text'`.
+There is also an explicit way to declare a string literal - it is a `text:` prefix. So `text:hello` turns into `'hello'`, `text:text` turns into `'text'`, etc.
 
 ## Plain SQL values
 As it was described above, string values will be converted to SQL string literals(`Homer` turns to `'Homer'`), but what if we need to write a SQL expression itself as a value? There is `sql:` prefix for these purposes: `sql:DEFAULT` turns to `DEFAULT`, `sql:NOW()` turns to `NOW()` and so on.
