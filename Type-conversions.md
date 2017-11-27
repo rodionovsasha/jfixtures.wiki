@@ -11,7 +11,7 @@ As it was described above, string values will be converted to SQL string literal
 Having `sql:` and `text:` prefixes it is possible to express any string literal and any plain SQL expression.
 
 ## NULL
-[YAML nulls](http://yaml.org/type/null.html) (`~`, `null`, `Null`, `NULL` or just empty value) will be converted into `NULL`
+[YAML nulls](http://yaml.org/type/null.html) (`~`, `null`, `Null`, `NULL` or just empty value) will be converted to `NULL`
 
 ## Booleans
 [YAML booleans](http://yaml.org/type/bool.html) will be converted to either `TRUE` or `FALSE` SQL boolean literals.
