@@ -8,7 +8,7 @@ There is also an explicit way to declare a string literal - it is a `text:` pref
 ## Plain SQL values
 As it was described above, string values will be converted to SQL string literals(`Homer` turns to `'Homer'`), but what if we need to write a SQL expression itself as a value? String values may have a special `sql:` prefix for these purposes: `sql:DEFAULT` turns to `DEFAULT`, `sql:NOW()` turns to `NOW()` and so on.
 
-With `sql:` and `text:` prefixes it is possible to express any string literal and any plain SQL expression.
+Having `sql:` and `text:` prefixes it is possible to express any string literal and any plain SQL expression.
 
 ## Not supported types
 Following YAML types are not supported by JFixtures at the moment and an exception will be thrown if they occur:
