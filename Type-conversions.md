@@ -29,4 +29,4 @@ We plan to support these types in the future, at least partially and for some SQ
 
 ## References
 [yaml types](http://yaml.org/type/)
-[snake yaml parser documentation)(https://bitbucket.org/asomov/snakeyaml/wiki/Documentation)
+[snake yaml parser documentation](https://bitbucket.org/asomov/snakeyaml/wiki/Documentation)
