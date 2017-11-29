@@ -28,6 +28,5 @@ Following YAML types are not supported by JFixtures at the moment and an excepti
 We plan to support these types in the future, at least partially and for some SQL dialects, but for now, please use plain SQL values to express complicated and non trivial SQL types.
 
 ## References
-[yaml types](http://yaml.org/type/)
-
-[snake yaml parser documentation](https://bitbucket.org/asomov/snakeyaml/wiki/Documentation)
+* [yaml types](http://yaml.org/type/)
+* [snake yaml parser documentation](https://bitbucket.org/asomov/snakeyaml/wiki/Documentation)
