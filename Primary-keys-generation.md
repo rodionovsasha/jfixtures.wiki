@@ -23,7 +23,7 @@ INSERT INTO "users" ("id", "name", "age", "hobby") VALUES (1620939541, 'Nat Flan
 Auto generated primary keys are just _hashed_ row names. As for example above, `1620939541` is a hashed `flanders`. The range of auto generate primary keys is 100_000...2_147_483_647. Values below 100_000 are reserved for user defined primary keys so they do not intersect with auto generates ones.
 
 ### Hashing algorithm
-Hashing algorithm is a _pure function_ that is based on `java.lang.String#hashCode` method. It guarantees that the generated primary key value depends only on the row name. For advanced understanding see the [implementation here](https://github.com/vkorobkov/jfixtures/blob/master/src/main/java/com/github/vkorobkov/jfixtures/IntId.java)
+Hashing algorithm is a _pure function_ that is based on `java.lang.String#hashCode` method. It guarantees that the generated primary key depends only on the row name. For advanced understanding see the [implementation](https://github.com/vkorobkov/jfixtures/blob/master/src/main/java/com/github/vkorobkov/jfixtures/IntId.java)
 
 ### API
 We recommend to not define primary keys manually when it is possible and to use auto generated ones instead, because string aliases are much easier to manage and to remember than the numeric primary keys. But in tests, though, it is often needed to pre-calculate the numeric value of primary key - imagine that you want to test a method like `User getUserById(Integer id)`. We have an API to get the numeric primary key value by row name(alias):
@@ -38,3 +38,9 @@ Integer flandersId = IntId.one("flanders");
 // Get a list of PKs by many row aliases
 List<Integer> simpsonsIds = IntId.many("homer", "bart", "marge", "lisa", "maggy");
 ```
+
+### Collisions
+TBD
+
+## Settings
+TBD
