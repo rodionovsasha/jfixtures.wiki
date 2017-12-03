@@ -17,12 +17,24 @@ converts to
 INSERT INTO "users" ("id", "name", "age", "hobby") VALUES (1, 'Homer J', 35, 'beer');
 INSERT INTO "users" ("id", "name", "age", "hobby") VALUES (1620939541, 'Nat Flanders', 40, 'bible');
 ```
-Please, pay attention, that for `homer` row the primary key(`id` column) is specified and goes to SQL "as is". For `flanders` row there is no primary key specified, so a new one was generated automatically and has value of `1620939541`.
+`homer` row has primary key defined(`id: 1`) and goes to SQL "as is", but `flanders` row, instead, does not have a primary key, so a new one was generated automatically and equals to `1620939541`.
 
 ## Auto generation
-Auto generated primary keys are just _hashed_ row names. For example above, `1620939541` is a hashed `flanders`. The range of auto generate primary keys is 100_000...2_147_483_647. It does not start from zero so if user defines primary keys manually with values below 100_000, is does guarantees that manually defined primary keys will never intersect with auto generated ones.
+Auto generated primary keys are just _hashed_ row names. As for example above, `1620939541` is a hashed `flanders`. The range of auto generate primary keys is 100_000...2_147_483_647. Values below 100_000 are reserved for user defined primary keys so they do not intersect with auto generates ones.
 
 ### Hashing algorithm
-Hashing algorithm fully relies on `java.lang.String#hashCode` method, so different JVMs can produce different auto generated primary keys. Hash generation is a pure function and it guarantees that running on the same JVM the same row name _always_ produces the same hash. For advanced understanding see the [implementation here](https://github.com/vkorobkov/jfixtures/blob/master/src/main/java/com/github/vkorobkov/jfixtures/IntId.java)
+Hashing algorithm is a _pure function_ that is based on `java.lang.String#hashCode` method. It guarantees that the generated primary key value depends only on the row name. For advanced understanding see the [implementation here](https://github.com/vkorobkov/jfixtures/blob/master/src/main/java/com/github/vkorobkov/jfixtures/IntId.java)
 
-### Hash API
+### API
+We recommend to not define primary keys manually when it is possible and to use auto generated ones instead, because string aliases are much easier to manage and to remember than the numeric primary keys. But in tests, though, it is often needed to pre-calculate the numeric value of primary key - imagine that you want to test a method like `User getUserById(Integer id)`. We have an API to get the numeric primary key value by row name(alias):
+```java
+import com.github.vkorobkov.jfixtures.IntId;
+
+...
+
+// Get PK by row alias
+Integer flandersId = IntId.one("flanders");
+
+// Get a list of PKs by many row aliases
+List<Integer> simpsonsIds = IntId.many("homer", "bart", "marge", "lisa", "maggy");
+```
