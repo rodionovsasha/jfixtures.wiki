@@ -44,5 +44,15 @@ Since primary keys are hashed row names, there is a small chance to meet a colli
 
 Also, we [work on bigger primary keys](https://github.com/vkorobkov/jfixtures/issues/68) so the probability of collisions will be much lower.
 
-## Settings
-TBD
+## Customisation
+Primary keys behaviour for table(or for a group of tables) could be customised with [table properties](https://github.com/vkorobkov/jfixtures/wiki/Table-properties) that are described above:
+
+### Turn auto generation off and on:
+```yaml
+tables:
+  friends_do_not_have_generated_pk: # do not generate id for friends table automatically
+    applies_to: "friends"
+    pk:
+      generate: false
+```
+By default PK auto generation is enabled. When disabled, and no PK is specified manually for a row, then no PK column will be generated in destination SQL.
