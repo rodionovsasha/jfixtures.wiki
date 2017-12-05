@@ -58,7 +58,7 @@ tables:
 ```
 By default PK auto generation is enabled. When disabled, and no PK is specified manually for a row, then no PK column will be generated in destination SQL.
 
-### User defined PK name
+### User defined PK column
 Example of `.conf.yml`:
 ```yaml
 tables:
@@ -67,5 +67,4 @@ tables:
     pk:
       column: friend_id
 ```
-
-TBD
+The default column for a PK is `id`. You may override it when your database or particular table(s) have different primary keys columns or naming conventions/standards.
