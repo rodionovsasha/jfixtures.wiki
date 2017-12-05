@@ -56,3 +56,14 @@ tables:
       generate: false
 ```
 By default PK auto generation is enabled. When disabled, and no PK is specified manually for a row, then no PK column will be generated in destination SQL.
+
+### Different PK column name
+```yaml
+tables:
+  friends_has_custom_pk:
+    applies_to: "friends"
+    pk:
+      column: friend_id
+```
+
+TBD
