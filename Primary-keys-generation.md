@@ -40,7 +40,9 @@ List<Integer> simpsonsIds = IntId.many("homer", "bart", "marge", "lisa", "maggy"
 ```
 
 ### Collisions
-TBD
+Since primary keys are hashed row names, there is a small chance to meet a collision: different row names may produce the same primary key. The probability of collision is low: 4.66 * 10<sup>-10</sup> or 4.66 * 10<sup>-12</sup> percent. If you met a collision, think of giving another name to your row or about specifying the PK manually. 
+
+Also, we [work on bigger primary keys](https://github.com/vkorobkov/jfixtures/issues/68) so the probability of collisions will be much lower.
 
 ## Settings
 TBD
