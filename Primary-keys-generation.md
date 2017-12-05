@@ -67,4 +67,4 @@ tables:
     pk:
       column: friend_id
 ```
-The default column name which JFixture uses for a PK is `id`. You can override the `id` value in case your database or particular table(s) have different primary keys columns or naming conventions/standards.
+The default column name which JFixture uses for a PK is `id`. You can override it when case your database or particular table(s) have different primary keys columns or naming conventions/standards.
