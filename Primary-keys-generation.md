@@ -47,7 +47,7 @@ Also, we [work on bigger primary keys](https://github.com/vkorobkov/jfixtures/is
 ## Customisation
 Primary keys behaviour for table(or for a group of tables) could be customised with [table properties](https://github.com/vkorobkov/jfixtures/wiki/Table-properties) that are described above:
 
-### Turn auto generation off and on:
+### Turn auto generation off and on
 Example of `.conf.yml`:
 ```yaml
 tables:
