@@ -58,7 +58,7 @@ tables:
 ```
 By default PK auto generation is enabled. When disabled, and no PK is specified manually for a row, then no PK column will be generated in destination SQL.
 
-### Different PK column name
+### User defined PK name
 Example of `.conf.yml`:
 ```yaml
 tables:
