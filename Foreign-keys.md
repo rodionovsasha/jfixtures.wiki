@@ -2,7 +2,7 @@
 Foreign keys is an important part of the relational databases and is used, basically, to build relationships between the tables.
 
 JFixtures provides significant benefits when it is aware of tables relationships:
-1. _Well readable string aliases(row names) to refer tables_:
+1. __Well readable string aliases(row names) to refer tables:__
 ```yaml
 # authors.yml
 
@@ -23,6 +23,10 @@ negative_comment:
   rate: 0
 ```
 
-2. Automatic tables ordering:
+2. __Automatic tables ordering:__
 
-JFixtures takes care of the tables order, finding the dependencies between tables and aligning the dependent tables first. For example, if table comments has foreign keys to tables users and tickets, then users/tickets go first in the result SQL to satisfy comments
+JFixtures takes care of the tables ordering, finding dependencies between the tables and putting the dependencies _before_ the tables that refer to them. For example above, table `authors` goes first to the result SQL because it is a _dependency_ for `comments` table.
+
+3. __Early errors detection:__
+
+If a referred row does not exist, or if there is a circular references between the tables, JFixture fails gracefully with a clear message, preventing generation of inconsistent SQL data early.
