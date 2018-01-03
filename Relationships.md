@@ -14,7 +14,7 @@ bart: { name: "Bart Simpson", age: 12 }
 
 positive_comment:
   author_id: homer # REFERS to authors.homer.id(either auto generated or manually defined)
-  text: I liked this movies a lot
+  text: I liked this movie a lot
   rate: 10
 
 negative_comment:
