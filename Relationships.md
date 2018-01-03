@@ -53,6 +53,8 @@ Table names, both referred and referring, can have dots to express the full cano
 
 For example above with `authors` and `comments` the config file would describe relationships like:
 ```yaml
+# .conf.yml
+
 refs:
   comments:
     author_id: authors
