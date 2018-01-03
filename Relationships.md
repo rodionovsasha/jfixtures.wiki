@@ -2,7 +2,7 @@
 [Relationships](https://en.wikipedia.org/wiki/Relational_database#Relationships) between the tables is an important part of the relational databases.
 
 When JFixtures is aware of relationships it provides significant benefits:
-1. __Well readable string aliases(row names) to refer tables:__
+1. __Well readable string aliases(row names) as bridges to referred tables:__
 ```yaml
 # authors.yml
 
