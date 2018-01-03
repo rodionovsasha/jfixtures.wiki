@@ -67,4 +67,6 @@ For every value of the `author_id` foreign key(`homer`, `bart`) _must be defined
 
 It does not matter whether primary keys of a referred table are auto generated or specified manually. [See more about the primary keys](https://github.com/vkorobkov/jfixtures/wiki/Primary-keys)
 
-If a referred row can not be found by it's name(alias), then JFixtures fails.
+If a referred table's row can not be found by it's name(alias), then JFixtures fails.
+
+JFixtures allows a table to refer to itself, so the "parent-child"-like relationships are possible.
