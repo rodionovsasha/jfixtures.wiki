@@ -59,3 +59,12 @@ refs:
   comments:
     author_id: authors
 ```
+
+## How it works
+In example above the _referring_ table is `comments`. It has a foreign key called `author_id` which points to the `authors` table. The `authors` table is the _referred_ table.
+
+For every value of the `author_id` foreign key(`homer`, `bart`) _must be defined_ a row in the referred `authors` table, so the FK and the row name(alias) have the same value. So JFixtures replaces foreign key values with the primary key value of the referred table, basing on the fact that the foreign key value equals to the referred table's row name(alias).
+
+It does not matter whether primary keys of a referred table are auto generated or specified manually.
+
+If a referred row can not be found by it's name(alias), then JFixtures fails.
