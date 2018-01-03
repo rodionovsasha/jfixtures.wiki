@@ -65,6 +65,6 @@ In example above the _referring_ table is `comments`. It has a foreign key calle
 
 For every value of the `author_id` foreign key(`homer`, `bart`) _must be defined_ a row in the referred `authors` table, so the FK value and the row name(alias) are the same. JFixtures replaces foreign key values with the primary key value of the referred table, basing on the fact that the foreign key value equals to the referred table's row name(alias).
 
-It does not matter whether primary keys of a referred table are auto generated or specified manually.
+It does not matter whether primary keys of a referred table are auto generated or specified manually. [See more about the primary keys](https://github.com/vkorobkov/jfixtures/wiki/Primary-keys)
 
 If a referred row can not be found by it's name(alias), then JFixtures fails.
