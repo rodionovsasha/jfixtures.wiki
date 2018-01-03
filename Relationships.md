@@ -51,7 +51,7 @@ refs:
 ```
 Table names, both referred and referring, can have dots to express the full canonical path: `"admin.permissions"` or `"public.comments"` are _valid_ table names. Note that quotes are required when the dots are used, so YAML parser thinks that table name is a string.
 
-For example above with `authors` and `comments` the config file would describe relationships like:
+For example above with `authors` and `comments` the config file would describe the relationships like:
 ```yaml
 # .conf.yml
 
