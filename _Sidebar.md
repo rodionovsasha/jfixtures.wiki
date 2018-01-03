@@ -6,3 +6,4 @@
 - [Fixture](https://github.com/vkorobkov/jfixtures/wiki/Fixture)
 - [Type conversions](https://github.com/vkorobkov/jfixtures/wiki/Type-conversions)
 - [Primary keys](https://github.com/vkorobkov/jfixtures/wiki/Primary-keys)
+- [Relationships](https://github.com/vkorobkov/jfixtures/wiki/Relationships)
