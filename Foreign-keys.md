@@ -1,7 +1,7 @@
 ## Why
 Foreign keys is an important part of the relational databases and is used, basically, to build relationships between the tables.
 
-Whenb JFixtures is aware of tables relationships it provides significant benefits:
+When JFixtures is aware of tables relationships it provides significant benefits:
 1. __Well readable string aliases(row names) to refer tables:__
 ```yaml
 # authors.yml
