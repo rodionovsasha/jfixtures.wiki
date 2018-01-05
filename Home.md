@@ -74,7 +74,7 @@ JFixtures support a few database dialects:
 * `SQL 99` which covers many databases(Postgres, Oracle, H2, SqlLite, Yandex ClickHouse, Sybase and many others)
 * MySql
 * Miscrosoft Sql 
-* [Adding a custom database support is easy](https://github.com/vkorobkov/jfixtures#how-to-add-a-custom-database-support-eg-h2) or [submit us an issue](https://github.com/vkorobkov/jfixtures/issues)
+* [Adding a custom database support is easy](https://github.com/vkorobkov/jfixtures/wiki/How-to-add-a-new-SQL-dialect) or [submit us an issue](https://github.com/vkorobkov/jfixtures/issues)
 
 JFixtures can export the result into XML, so it is possible then to transform the XML into any other custom format, either SQL or not
 
