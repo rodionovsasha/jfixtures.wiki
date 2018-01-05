@@ -34,5 +34,8 @@ import com.github.vkorobkov.jfixtures.JFixtures;
 JFixtures.msSql("/home/user/fixtures-folder").toFile("home/user/test-data.sql");
 ```
 
+### Compile fixtures to XML
+There is also `JFixtures.xml` method which allows to save the result into either XML file or just into a string with XML content.
+
 ## JFixtures as a command line tool
 JFixtures is also distributed as a self packaged runnable jar which could be used as command line utility. This is a separate project, please, [check it out on GitHub](https://github.com/vkorobkov/jfixtures-cmd)
