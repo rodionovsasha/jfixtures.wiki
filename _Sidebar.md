@@ -7,3 +7,6 @@
 - [Type conversions](https://github.com/vkorobkov/jfixtures/wiki/Type-conversions)
 - [Primary keys](https://github.com/vkorobkov/jfixtures/wiki/Primary-keys)
 - [Relationships](https://github.com/vkorobkov/jfixtures/wiki/Relationships)
+- Advanced topics
+  - [How to add a new SQL dialect](https://github.com/vkorobkov/jfixtures/wiki/How-to-add-a-new-SQL-dialect)
+  - [How to contribute](https://github.com/vkorobkov/jfixtures/wiki/Contribution)
