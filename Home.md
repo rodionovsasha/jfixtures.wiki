@@ -82,6 +82,8 @@ JFixtures can export the result into XML, so it is possible then to transform th
 By the moment JFixtures has only one compile time dependency - `org.yaml:snakeyaml:jar` for parsing source YML files.
 
 ## Feedback and contribution
-We are always happy to get any kind of feedback in any form: github issues, pull requests, or just contact us by email directly(you'll find them in [pom.xml](https://github.com/vkorobkov/jfixtures/blob/master/pom.xml)
+We are happy if [you contribute](https://github.com/vkorobkov/jfixtures/wiki/Contribution)
 
-Also, welcome to [join us on slack](https://jfixtures.slack.com)
+Also, feel free to email us, the emails are in [pom.xml](https://github.com/vkorobkov/jfixtures/blob/master/pom.xml)
+
+And [join us on slack](https://jfixtures.slack.com)
