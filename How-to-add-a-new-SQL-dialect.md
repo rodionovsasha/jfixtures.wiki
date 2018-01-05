@@ -31,31 +31,31 @@ After that it is possible to convert the XML into any other format using any too
 Below is the example of how the result XML could look like:
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-    <instructions>
-    <instruction type="CleanTable" table="users" cleanMethod="DELETE"/>
-    <instruction type="InsertRow" table="users" rowName="bart">
-        <values>
-            <entry>
-                <key>id</key>
-                <value type="AUTO">2</value>
-            </entry>
-            <entry>
-                <key>name</key>
-                <value type="TEXT">Vlad</value>
-            </entry>
-            <entry>
-                <key>age</key>
-                <value type="TEXT">15</value>
-            </entry>
-            <entry>
-                <key>role</key>
-                <value type="TEXT">Admin</value>
-            </entry>
-            <entry>
-                <key>hobby</key>
-                <value type="TEXT">Programming</value>
-            </entry>
-        </values>
-    </instruction>
+<instructions>
+  <instruction type="CleanTable" table="users" cleanMethod="DELETE"/>
+  <instruction type="InsertRow" table="users" rowName="bart">
+    <values>
+      <entry>
+        <key>id</key>
+        <value type="AUTO">2</value>
+      </entry>
+      <entry>
+        <key>name</key>
+        <value type="TEXT">Vlad</value>
+      </entry>
+      <entry>
+        <key>age</key>
+        <value type="TEXT">15</value>
+      </entry>
+      <entry>
+        <key>role</key>
+        <value type="TEXT">Admin</value>
+      </entry>
+      <entry>
+        <key>hobby</key>
+        <value type="TEXT">Programming</value>
+      </entry>
+    </values>
+  </instruction>
 </instructions>
 ```
