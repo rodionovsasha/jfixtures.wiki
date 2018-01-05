@@ -76,6 +76,8 @@ JFixtures support a few database dialects:
 * Miscrosoft Sql 
 * [Adding a custom database support is easy](https://github.com/vkorobkov/jfixtures#how-to-add-a-custom-database-support-eg-h2) or [submit us an issue](https://github.com/vkorobkov/jfixtures/issues)
 
+JFixtures can export the result into XML, so it is possible then to transform the XML into any other custom format, either SQL or not
+
 ### Dependencies
 By the moment JFixtures has only one compile time dependency - `org.yaml:snakeyaml:jar` for parsing source YML files.
 
