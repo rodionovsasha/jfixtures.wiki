@@ -1,3 +1,5 @@
+JFixture has facilities to clean tables before it inserts new data into them, so the data won't intersect between JFixtures runs.
+
 There is a [table property](https://github.com/vkorobkov/jfixtures/wiki/Table-properties) named `clean_up` which is responsible for cleaning the the table(s) before the `insert` instructions blocks. It could have following values: `delete`, `truncate` or `none`, the default value is `delete`.
 
 ## Delete
