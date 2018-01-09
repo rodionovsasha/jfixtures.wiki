@@ -9,6 +9,6 @@
   - [Primary keys](https://github.com/vkorobkov/jfixtures/wiki/Primary-keys)
   - [Relationships](https://github.com/vkorobkov/jfixtures/wiki/Relationships)
   - [Cleanup](https://github.com/vkorobkov/jfixtures/wiki/Table-cleanup)
-- Advanced topics
+- Advanced
   - [Add a new SQL dialect](https://github.com/vkorobkov/jfixtures/wiki/How-to-add-a-new-SQL-dialect)
   - [Contribution](https://github.com/vkorobkov/jfixtures/wiki/Contribution)
