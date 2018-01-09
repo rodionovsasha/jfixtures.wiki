@@ -2,11 +2,13 @@
 - [Home](https://github.com/vkorobkov/jfixtures/wiki)
 - [Usage](https://github.com/vkorobkov/jfixtures/wiki/Usage)
 - [Terminology](https://github.com/vkorobkov/jfixtures/wiki/Terminology)
-- [Tables](https://github.com/vkorobkov/jfixtures/wiki/Tables)
-- [Fixture](https://github.com/vkorobkov/jfixtures/wiki/Fixture)
-- [Type conversions](https://github.com/vkorobkov/jfixtures/wiki/Type-conversions)
-- [Primary keys](https://github.com/vkorobkov/jfixtures/wiki/Primary-keys)
-- [Relationships](https://github.com/vkorobkov/jfixtures/wiki/Relationships)
+- Basics
+  - [Tables](https://github.com/vkorobkov/jfixtures/wiki/Tables)
+  - [Fixture](https://github.com/vkorobkov/jfixtures/wiki/Fixture)
+  - [Type conversions](https://github.com/vkorobkov/jfixtures/wiki/Type-conversions)
+  - [Primary keys](https://github.com/vkorobkov/jfixtures/wiki/Primary-keys)
+  - [Relationships](https://github.com/vkorobkov/jfixtures/wiki/Relationships)
+  - [Cleanup](https://github.com/vkorobkov/jfixtures/wiki/Table-cleanup)
 - Advanced topics
   - [Add a new SQL dialect](https://github.com/vkorobkov/jfixtures/wiki/How-to-add-a-new-SQL-dialect)
   - [Contribution](https://github.com/vkorobkov/jfixtures/wiki/Contribution)
