@@ -45,6 +45,7 @@ tables:
     applies_to: /.+ # applies to every tables
     clean_up: none
 
+  # overrides the previous rule for the <logs> table
   clean_logs:
     applies_to: logs
     clean_up: delete
