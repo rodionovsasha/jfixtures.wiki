@@ -10,11 +10,12 @@ The plan is:
 4. Get technical help/explanation if needed
 5. Prepare the change for [wiki](https://github.com/vkorobkov/jfixtures/wiki)
 
-## Build project locally
+## Prepare the project
 1. Make sure Java 8+ is installed
-2. Clone the repository and switch to `develop` branch
-3. Build it with `./mvnw clean install` (the first run may take a while)
-4. Cut a branch, for example, `bug/fails-on-binary-in-yml` or `feature/add-date-type-support`
+2. Fork the repository and [follow the standard contribution flow of GitHub](https://github.com/MarcDiethelm/contributing/blob/master/README.md)
+3. Switch to `develop` branch, the target branch of JFixtures project
+4. Build with `./mvnw clean install` (the first run may take a while)
+5. Cut a branch for the change, for example, `bug/fails-on-binary-in-yml` or `feature/add-date-type-support`
 
 ## Make the change
 1. Make the change itself
