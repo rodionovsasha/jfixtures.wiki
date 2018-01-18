@@ -33,9 +33,11 @@ git remote add upstream git@github.com:vkorobkov/jfixtures.git
 3. Ensure that `./mvnw clean install` passes. It does a lot: static analysis check, formatting check, test coverage check.
 
 ## Submit a pull request(PR)
-1. The PR should have sane title
-2. The description should contain a link to the issue
-3. The build should pass
+1. Push the change into `origin`: `git push origin`
+2. Swap back to the browser and navigate to your fork of the project and you'll see that your new branch is listed at the top with a handy "Compare & pull request" button
+3. Push "Compare & pull request" button and open a PR
+4. Ensure that the PR should have sane title and description
+5. Ensure that the description contains a link to the issue
 
 ## Work with feedback from code owners
 Code owners will review the PR and probably will leave some questions/remarks. These needs to be answered/fixed.
