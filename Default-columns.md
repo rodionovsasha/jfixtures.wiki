@@ -57,3 +57,4 @@ bart: { name: 'Bart', age: 12 }
 TBD:
 * column in fixture override the default column
 * how the default columns merge in the configuration
+* [yaml anchors](https://learnxinyminutes.com/docs/yaml/)
