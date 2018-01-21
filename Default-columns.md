@@ -22,7 +22,7 @@ bart:
   active: true
   cr_date: sql:NOW()
 ```
-Here `version`, `active` and `cr_date` columns are repeated for every row. To reduce copying/pasting job and to improve readability, these columns can be extracted into a [table property](https://github.com/vkorobkov/jfixtures/wiki/Table-properties) of the configuration:
+Here, the values for `version`, `active` and `cr_date` columns are repeated for every row. To reduce copying/pasting job and to improve readability, these columns can be extracted into a [table property](https://github.com/vkorobkov/jfixtures/wiki/Table-properties) of the configuration:
 ```yaml
 tables:
   users_default_columns:
