@@ -91,14 +91,14 @@ tables:
 
 Within this configuration, every table will inherit `version: 1` for every row.
 
-`users` table with inherit the following columns:
+Rows from `users` table with inherit the following columns:
 ```yaml
 version: 2
 active: true
 cr_date: sql:NOW()
 ```
 
-And `roles` table will inherit:
+Rows from `roles` table will inherit:
 ```yaml
 version: 1
 cr_date: sql:NOW()
