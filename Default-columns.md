@@ -65,5 +65,41 @@ vlad:
   # active and cr_date are inherited
 ```
 
-TBD:
-* how the default columns merge in the configuration
+## Multirule configuration
+When the configuration has many matching rules with default columns, these rules will be merged: every next matching rule extends and overrides the default columns of the previously matched rule:
+
+```yaml
+# .conf.yaml
+tables:
+  every_table_has_version:
+    applies_to: /.+ # matches every table
+    default_columns:
+      version: 1
+
+  users_default_cols:
+    applies_to: users
+    default_columns:
+      version: 2
+      active: true
+      cr_date: sql:NOW()
+  
+  roles_default_cols:
+    applies_to: roles
+    default_columns:
+      cr_date: sql:NOW()
+```
+
+Within this configuration, every table will inherit `version: 1` for every row.
+
+`users` table with inherit the following columns:
+```yaml
+version: 2
+active: true
+cr_date: sql:NOW()
+```
+
+And `roles` table will inherit:
+```yaml
+version: 1
+cr_date: sql:NOW()
+```
