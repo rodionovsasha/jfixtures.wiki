@@ -1,3 +1,5 @@
+## Basics
+
 Default columns mechanism allows every row for a given table(or for a group of tables) to inherit a predefined set of columns. It may be useful to extract "service", common columns into a single place instead of having them copied each time manually.
 
 Let's take a look at the `users.yml` fixture:
@@ -54,7 +56,14 @@ homer: { name: 'Homer', age: 45 }
 bart: { name: 'Bart', age: 12 }
 ```
 
+Columns in fixtures have a priority over the default columns:
+```yaml
+vlad:
+  name: Vlad
+  age: 29
+  version: 2 # Overrides the default [version: 1]
+  # active and cr_date are inherited
+```
+
 TBD:
-* column in fixture override the default column
 * how the default columns merge in the configuration
-* [yaml anchors](https://learnxinyminutes.com/docs/yaml/)
