@@ -31,7 +31,7 @@ JFixtures.mysql("/home/user/fixtures-folder").toFile("home/user/test-data.sql");
 ```java
 import com.github.vkorobkov.jfixtures.JFixtures;
 
-JFixtures.msSql("/home/user/fixtures-folder").toFile("home/user/test-data.sql");
+JFixtures.microsoftSql("/home/user/fixtures-folder").toFile("home/user/test-data.sql");
 ```
 
 ### Compile fixtures to XML
