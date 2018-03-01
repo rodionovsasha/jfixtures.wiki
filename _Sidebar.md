@@ -14,3 +14,4 @@
   - [Add a new SQL dialect](https://github.com/vkorobkov/jfixtures/wiki/How-to-add-a-new-SQL-dialect)
   - [Contribution](https://github.com/vkorobkov/jfixtures/wiki/Contribution)
   - [Default columns](https://github.com/vkorobkov/jfixtures/wiki/Default-columns)
+  - [Custom SQL](https://github.com/vkorobkov/jfixtures/wiki/Custom-SQL)
