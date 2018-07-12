@@ -41,7 +41,7 @@ INSERT INTO comments ...;
 tables:
   no_clean_up:
     applies_to: "friends"
-    clean_up: "none"
+    clean_method: "none"
   clean_up_table:
     applies_to: "users"
     clean_method: "delete" # might be delete, truncate or none
